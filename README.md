@@ -47,7 +47,7 @@ Tech: Unity, C#, WebGL
 
 ### Python Programs Collection
 
-Archive of **100+ Python programs** exploring algorithms, GUI applications, utilities, and logic experiments.
+Archive of **200+ Python programs** exploring algorithms, GUI applications, utilities, and logic experiments.
 
 Tech: Python, Tkinter, Pygame
 
