@@ -6,7 +6,7 @@ Student developer focused on **productivity systems, educational tools, and prac
 
 I’m a Class 12 CBSE student interested in computer science, mathematics, and building systems that solve real-world problems. I enjoy designing tools that help people study better, work more efficiently, and understand their productivity patterns.
 
-I started programming during the COVID period and have since built **100+ Python programs** along with larger projects including study analytics tools, educational games, and web applications.
+I started programming during the COVID period and have since built **200+ Python programs** along with larger projects including study analytics tools, educational games, and web applications.
 
 ---
 
