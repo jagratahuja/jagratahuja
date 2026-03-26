@@ -110,8 +110,7 @@ Tech: Python, Tkinter, Pygame
 
 Email: jagrat.ahuja@live.com  
 
-GitHub:  
-https://github.com/jagratahuja
+GitHub: https://github.com/jagratahuja
 
 ---
 
