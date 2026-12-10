@@ -1,117 +1,27 @@
-# Hi, I'm Jagrat Ahuja 👋
+# Jagrat Ahuja
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=58A6FF&size=28&center=true&vCenter=true&width=800&lines=Student+Developer;Building+Productivity+Systems;Educational+Software+Builder;Interested+in+Computer+Science)
+I'm a student developer interested in computer science and in how software makes a process easier to understand. I build small web tools and experiments around study habits, deadlines, decision-making and simulation.
 
-Student developer focused on **productivity systems, educational tools, and practical software projects**.
+[Portfolio](https://www.jagrat.tech/) · [GitHub](https://github.com/jagratahuja)
 
-I’m a Class 12 CBSE student interested in computer science, mathematics, and building systems that solve real-world problems. I enjoy designing tools that help people study better, work more efficiently, and understand their productivity patterns.
+## Selected public projects
 
-I started programming during the COVID period and have since built **200+ Python programs** along with larger projects including study analytics tools, educational games, and web applications.
+| Project | What I worked on |
+| --- | --- |
+| [StudyOS](https://github.com/jagratahuja/studyos) | A study log with timed and manual entries, task-completion scoring and charts backed by Supabase. [Demo](https://studyos-jagratahuja.vercel.app/) |
+| [TimeScope](https://github.com/jagratahuja/timescope) | A countdown dashboard that stores deadlines locally, sorts them by due date and calculates elapsed progress. [Demo](https://timescope-jagratahuja.vercel.app/) |
+| [ResQAI](https://github.com/jagratahuja/resqai) | A team-built educational simulator. I integrated the Flask API and multi-incident flow for a project using synthetic data, a random forest and a resource allocation solver. [Hosted frontend](https://resqai-jagrat.vercel.app/) |
+| [Curiosity Engine](https://github.com/jagratahuja/curiosity-engine) | A browser tool that shuffles research prompts and remembers exploration progress. [Demo](https://curiosity-jagratahuja.vercel.app/) |
+| [Python Programs](https://github.com/jagratahuja/python-programs) | A growing archive of exercise solutions from my early Python practice, with the corresponding prompts and source files. |
 
----
+## Technical interests
 
-## 🌐 Portfolio
+- **Productivity and interaction design.** StudyOS and TimeScope explore how timing, progress and task data can be made legible in an interface.
+- **Algorithms, modelling and optimisation.** In ResQAI I worked on connecting model output to a constrained allocation workflow and exposing it through a web app.
+- **Learning by building.** My Python archive records the fundamentals I practised before moving on to larger web projects.
 
-Personal Website  
-https://jagratahuja.vercel.app/
+## Languages and tools
 
----
+I use TypeScript and JavaScript with React, Next.js and Vite, and build interfaces with HTML and CSS. I use Python for exercises and Flask APIs. StudyOS has given me experience with SQL and Supabase, while ResQAI has given me experience integrating scikit-learn and PuLP.
 
-## 🚀 Projects
-
-### StudyOS
-
-Study efficiency analysis system that evaluates **focus level, study duration, and task completion** to generate productivity insights and help students understand how effectively they study.
-
-Repository:  
-https://github.com/jagratahuja/studyos
-
----
-
-### TimeScope
-
-Real-time countdown dashboard that visualizes **time remaining until important events** using live countdown cards and progress indicators.
-
-Repository:  
-https://github.com/jagratahuja/timescope
-
----
-
-### XSCAPE: The Equation Quest
-
-Educational math game designed to help students practice **equations and inequalities** through an interactive level-based system.
-
-Tech: Unity, C#, WebGL
-
----
-
-### Python Programs Collection
-
-Archive of **200+ Python programs** exploring algorithms, GUI applications, utilities, and logic experiments.
-
-Tech: Python, Tkinter, Pygame
-
----
-
-## 🧠 Tech Stack
-
-### Programming
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![CSharp](https://img.shields.io/badge/CSharp-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Frameworks & Libraries
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![NextJS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-![Tailwind](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
-
-![Tkinter](https://img.shields.io/badge/Tkinter-GUI-blue?style=for-the-badge)
-![Pygame](https://img.shields.io/badge/Pygame-GameDev-green?style=for-the-badge)
-
-### Tools
-
-![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
-
----
-
-## 🔨 Currently Building
-
-• StudyOS – study analytics and productivity system  
-• Developer productivity tools  
-• Educational software and experiments  
-
----
-
-## 🏆 Achievements
-
-• 3rd Rank – Spectrum Maths Fest Interschool Competition  
-• 3rd Rank – Pi-Fest Mathematics Competition (Bosco School)  
-• 3rd Rank – Mathematics Competition (Doon Public School) – ₹1000 Cash Prize  
-• Participant – CBSE Science Exhibition (Paper from Grass project)  
-• Multiple Gold, Silver, Bronze medals in Mathematics, Science, English, and Computer Olympiads  
-• Earth House Captain  
-• Featured in Times of India NIE (School French Day Assembly)
-
----
-
-## 📊 GitHub Activity Graph
-
-![Jagrat's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jagratahuja&theme=tokyo-night)
-
----
-
-## 📫 Contact
-
-Email: jagrat.ahuja@live.com  
-
-GitHub: https://github.com/jagratahuja
-
----
-
-⭐ Always building new ideas in **computer science, productivity systems, and educational technology.**
+I'm interested in building on those projects with stronger testing, more reproducible data workflows, and clearer ways to communicate the limits of a model or metric.
